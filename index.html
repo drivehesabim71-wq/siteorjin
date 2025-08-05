@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Otelim</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="logo"><a href="index.html">🏨 KİNGSİZE LTD</a></div>
+        <nav>
+            <ul>
+                <li><a href="index.html" class="active">Ana Sayfa</a></li>
+                <li><a href="#">Konumlar</a></li>
+                <li><a href="#">İletişim</a></li>
+                <li><a href="#">Rezervasyon</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="overlay"></div>
+        <div class="hero-text">
+            <h1 class="fade-in">Ankara'nın En Ateşli Escortları</h1>
+            <p class="slide-up">Hayalinizdeki hatunlar için mükemmel adres.</p>
+            <a href="#" id="rezBtn" class="btn glow-btn">Hemen Rezervasyon Yap</a>
+        </div>
+    </section>
+
+    <!-- Özellikler -->
+    <section class="features">
+        <div class="feature-box fade-in">
+            <img src="images/köylü.jpg" alt="Otel 1">
+            <h3>Sarışın Bomba</h3>
+            <p>Çorumun en ateşli hatunuyla tanış.</p>
+        </div>
+        <div class="feature-box fade-in" style="animation-delay:0.3s;">
+            <img src="images/ali.jpg" alt="Otel 2">
+            <h3>Esmer Şeker</h3>
+            <p>Kırşehirin En ateşli esmeriyle tanış.</p>
+        </div>
+        <div class="feature-box fade-in" style="animation-delay:0.6s;">
+            <img src="images/kadir.jpg" alt="Otel 3">
+            <h3>Et Bebek Qadir</h3>
+            <p> Bu Güne Kadar Gördüğünüz en sapık hatunla tanışın.</p>
+        </div>
+    </section>
+
+    <!-- Rezervasyon Modal -->
+    <div id="rezModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>escort Seçimi</h2>
+            <select id="otelSec">
+                <option value="">escort seçiniz</option>
+                <option value="Sarışın Bomba">Sarışın Bomba</option>
+                <option value="Esmer Şeker">Esmer Şeker</option>
+                <option value="Et Bebek Qadir">Et Bebek Qadir</option>
+            </select>
+            <button id="onayBtn" class="btn">Onayla</button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>📍 Ankara, Türkiye | 📞 +90 555 555 55 55 | ✉ info@otelim.com</p>
+        <p>&copy; 2025 KİNGSİZE - Tüm Hakları Saklıdır.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
